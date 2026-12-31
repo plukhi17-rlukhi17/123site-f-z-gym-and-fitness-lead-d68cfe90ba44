@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0A74DA;
+  --color-secondary: #F5A623;
+  --color-background: #FFFFFF;
+  --color-surface: #F4F4F4;
+  --color-text-primary: #212121;
+}
+
+.bg-primary { background-color: var(--color-primary); }
+.text-primary { color: var(--color-primary); }
+.bg-secondary { background-color: var(--color-secondary); }
+.text-secondary { color: var(--color-secondary); }
+.bg-surface { background-color: var(--color-surface); }
+
+body { font-family: 'Open Sans', sans-serif; color: var(--color-text-primary); }
+h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; }
